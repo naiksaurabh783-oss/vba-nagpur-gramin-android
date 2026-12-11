@@ -97,7 +97,7 @@ fun ResultCard(
                 StatBoxesGrid(
                     items = listOf(
                         StatItem("तालुके", "Talukas", uiState.overallStats.totalTalukas.toString()),
-                        StatItem("गण", "Gans", uiState.overallStats.totalGans.toString()),
+                        StatItem("पं.स. सर्कल", "P.S. Circles", uiState.overallStats.totalGans.toString()),
                         StatItem("ग्रामपंचायती", "GPs", uiState.overallStats.totalGps.toString()),
                         StatItem("गावे", "Villages", uiState.overallStats.totalVillages.toString())
                     )
@@ -253,16 +253,16 @@ fun ResultCard(
                         val div = uiState.selectedDivision
                         StatBoxesGrid(
                             items = listOf(
-                                StatItem("निर्वाचक गण", "Gans", div.gansCount.toString()),
+                                StatItem("पं.स. सर्कल", "P.S. Circles", div.gansCount.toString()),
                                 StatItem("ग्रामपंचायती", "GPs", div.gpCount.toString()),
                                 StatItem("एकूण गावे", "Villages", div.villageCount.toString())
                             )
                         )
 
                         SectionHeader(
-                            title = "निर्वाचक गण",
-                            subtitle = "Election Gans",
-                            badge = "${div.gansCount} गण"
+                            title = "पंचायत समिती सर्कल",
+                            subtitle = "P.S. Circles",
+                            badge = "${div.gansCount} पं.स. सर्कल"
                         )
 
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -283,24 +283,24 @@ fun ResultCard(
                         val taluka = uiState.selectedTaluka
                         StatBoxesGrid(
                             items = listOf(
-                                StatItem("विभाग", "Divisions", taluka.divisionsCount.toString()),
-                                StatItem("गण", "Gans", taluka.gansCount.toString()),
+                                StatItem("जि.प. सर्कल", "Z.P. Circles", taluka.divisionsCount.toString()),
+                                StatItem("पं.स. सर्कल", "P.S. Circles", taluka.gansCount.toString()),
                                 StatItem("ग्रामपंचायती", "GPs", taluka.gpCount.toString()),
                                 StatItem("गावे", "Villages", taluka.villageCount.toString())
                             )
                         )
 
                         SectionHeader(
-                            title = "निवडणूक विभाग",
-                            subtitle = "Election Divisions",
-                            badge = "${taluka.divisionsCount} विभाग"
+                            title = "जिल्हा परिषद सर्कल",
+                            subtitle = "Z.P. Circles",
+                            badge = "${taluka.divisionsCount} जि.प. सर्कल"
                         )
 
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                             uiState.availableDivisions.forEachIndexed { index, div ->
                                 HierarchyListItem(
                                     title = div.name,
-                                    detail = "${div.gansCount} गण • ${div.gpCount} ग्रामपंचायती",
+                                    detail = "${div.gansCount} पं.स. सर्कल • ${div.gpCount} ग्रामपंचायती",
                                     isSelected = false,
                                     accentColor = VbaOrange,
                                     onClick = { onSelectDivision(div) },

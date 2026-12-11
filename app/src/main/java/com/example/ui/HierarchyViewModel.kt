@@ -266,8 +266,8 @@ class HierarchyViewModel(application: Application) : AndroidViewModel(applicatio
 
         val parts = mutableListOf<String>()
         state.selectedTaluka?.let { parts.add("तालुका: ${it.name}") }
-        state.selectedDivision?.let { parts.add("विभाग: ${it.name}") }
-        state.selectedGan?.let { parts.add("गण: ${it.name}") }
+        state.selectedDivision?.let { parts.add("जिल्हा परिषद सर्कल (Z.P. Circle): ${it.name}") }
+        state.selectedGan?.let { parts.add("पंचायत समिती सर्कल (P.S. Circle): ${it.name}") }
         state.selectedGp?.let { parts.add("ग्रामपंचायत: ${it.strippedName}") }
         state.selectedVillage?.let { parts.add("गाव: ${it.strippedName}") }
 
@@ -276,7 +276,7 @@ class HierarchyViewModel(application: Application) : AndroidViewModel(applicatio
             sb.append(parts.joinToString("\n"))
         } else {
             val stats = state.overallStats
-            sb.append("\nतालुके: ${stats.totalTalukas} | गण: ${stats.totalGans} | ग्रामपंचायती: ${stats.totalGps} | गावे: ${stats.totalVillages}")
+            sb.append("\nतालुके: ${stats.totalTalukas} | जि.प. सर्कल: ${stats.totalDivisions} | पं.स. सर्कल: ${stats.totalGans} | ग्रामपंचायती: ${stats.totalGps} | गावे: ${stats.totalVillages}")
         }
 
         sb.append("\n\nजय भीम")

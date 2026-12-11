@@ -8,13 +8,13 @@
     <string name="label_taluka_en">Taluka</string>
     <string name="placeholder_taluka">— तालुका निवडा —</string>
 
-    <string name="label_division_mr">निवडणूक विभाग</string>
-    <string name="label_division_en">Election Division</string>
-    <string name="placeholder_division">— विभाग निवडा —</string>
+    <string name="label_division_mr">जिल्हा परिषद सर्कल</string>
+    <string name="label_division_en">Z.P. Circle</string>
+    <string name="placeholder_division">— जि.प. सर्कल निवडा —</string>
 
-    <string name="label_gan_mr">निर्वाचक गण</string>
-    <string name="label_gan_en">Election Gan</string>
-    <string name="placeholder_gan">— गण निवडा —</string>
+    <string name="label_gan_mr">पंचायत समिती सर्कल</string>
+    <string name="label_gan_en">P.S. Circle</string>
+    <string name="placeholder_gan">— पं.स. सर्कल निवडा —</string>
 
     <string name="label_gp_mr">ग्रामपंचायत</string>
     <string name="label_gp_en">Gram Panchayat</string>
