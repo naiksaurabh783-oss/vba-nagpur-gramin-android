@@ -1,0 +1,8 @@
+{
+  "name": "VBA - Nagpur Gramin",
+  "description": "Vanchit Bahujan Aghadi - Nagpur Gramin (वंचित बहुजन आघाडी - नागपूर ग्रामीण) - Offline district hierarchy directory for Taluka, Election Division, Election Gan, Gram Panchayat, and Villages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

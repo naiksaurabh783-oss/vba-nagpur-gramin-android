@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">VBA - Nagpur Gramin</string>
+    <string name="header_title">Vanchit Bahujan Aghadi - Nagpur Gramin</string>
+    <string name="header_subtitle">वंचित बहुजन आघाडी - नागपूर ग्रामीण</string>
+    <string name="header_logo_desc">Vanchit Bahujan Aghadi Logo</string>
+
+    <string name="label_taluka_mr">तालुका</string>
+    <string name="label_taluka_en">Taluka</string>
+    <string name="placeholder_taluka">— तालुका निवडा —</string>
+
+    <string name="label_division_mr">निवडणूक विभाग</string>
+    <string name="label_division_en">Election Division</string>
+    <string name="placeholder_division">— विभाग निवडा —</string>
+
+    <string name="label_gan_mr">निर्वाचक गण</string>
+    <string name="label_gan_en">Election Gan</string>
+    <string name="placeholder_gan">— गण निवडा —</string>
+
+    <string name="label_gp_mr">ग्रामपंचायत</string>
+    <string name="label_gp_en">Gram Panchayat</string>
+    <string name="placeholder_gp">— ग्रामपंचायत निवडा —</string>
+
+    <string name="label_village_mr">गाव / वस्ती</string>
+    <string name="label_village_en">Village</string>
+    <string name="placeholder_village">— गाव निवडा —</string>
+
+    <string name="action_reset">रीसेट / Reset</string>
+    <string name="action_share">शेअर / Share</string>
+    <string name="share_chooser_title">माहिती शेअर करा / Share</string>
+    <string name="snackbar_copied">माहिती क्लिपबोर्डवर कॉपी केली / Copied to clipboard</string>
+    <string name="snackbar_reset">सर्व निवडी पूर्ववत केल्या / Selection reset</string>
+
+    <string name="footer_text">जय भीम • Vanchit Bahujan Aghadi - Nagpur Gramin</string>
+    <string name="footer_subtext">वंचित बहुजन आघाडी - नागपूर ग्रामीण</string>
+</resources>
